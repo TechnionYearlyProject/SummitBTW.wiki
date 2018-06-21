@@ -1,6 +1,6 @@
 ## Overview
 
-We can divide our project into three main parts: the simulator, city hall’s interface, and the scheduling algorithm. The simulator generates the simulated traffic of our city, and displays it visually. The city hall’s interface can get real time statistics on the current traffic flow and compare different algorithms to optimize the traffic flow. The scheduling algorithm manages the traffic lights in the entire city by the input it receives from the simulation’s traffic sensors. We wrote our entire project in python.
+We can divide our project into three main parts: [the simulator](#the-simulator), [city hall’s interface](#city-halls-interface), and [the scheduling algorithm](#the-scheduling-algorithm). The simulator generates the simulated traffic of our city, and displays it visually. The city hall’s interface can get real time statistics on the current traffic flow and compare different algorithms to optimize the traffic flow. The scheduling algorithm manages the traffic lights in the entire city by the input it receives from the simulation’s traffic sensors. We wrote our entire project in python.
 
 ## The simulator
 
@@ -13,7 +13,7 @@ At the end of the simulation, an XML file is exported with the trip info, this f
 In our project we don’t want the simulation to be the only process running. The city hall’s requirement is that we could get real time statistics on the current traffic flow in the city. The major difference between simulated traffic to evaluate the scheduling algorithm, and the simulated traffic of a real city is that in a real city traffic never stops and the road network is much more complex. Therefore, the city hall’s interface has to run along with the SUMO simulator. In order to achieve that we created two threads: one with runs the simulator and the second the city hall’s interface. As a consequence, synchronization between the two threads is necessary.
 
 ## City hall’s interface
-The second logical part of our project is the city hall’s interface. Currently this interface has two main functionalities: real time statistics of the traffic flow, and statistics of the entire simulation - in order to evaluate and test the suggested scheduling algorithm.
+The second logical part of our project is the city hall’s interface. Currently this interface has two main functionalities: [real time statistics](#real-time-statistics) of the traffic flow, and [statistics of the entire simulation](#statistics-of-the-entire-simulation) - in order to evaluate and test the suggested scheduling algorithm.
 
 ### Real time statistics
 In order to achieve the first functionality- the real time statistics, changing the sumo simulator was needed. The real time statistics are accessed by a right mouse click on a desired junction.
