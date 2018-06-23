@@ -21,6 +21,9 @@ Install the required Python packages by running the following commands:
 cd SummitBTW
 
 pip install -r requirements.txt
+pip install pandas
+pip install gevent
+pip install prettytable
 ```
 
 ## SUMO
