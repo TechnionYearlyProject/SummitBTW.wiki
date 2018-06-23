@@ -27,8 +27,6 @@ pip install prettytable
 ```
 
 ## SUMO
-In order to install SUMO, [download](http://www.sumo.dlr.de/userdoc/Downloads.html) the version suitable for your OS and follow the installation instructions shown there.
+Add the environment variable `SUMO_HOME` with the path to the SUMO directory in the repository main directory- `<path-to-directory-where-repository-was-cloned-to>\SummitBTW\sumo-0.32.0`).
 
-Make sure you have an environment variable `SUMO_HOME` with the path to the directory SUMO was installed in (e.g. `C:\Program Files (x86)\DLR\Sumo\`).
-
-Add `$SUMO_HOME\tools\` (e.g. `C:\Program Files (x86)\DLR\Sumo\tools\`) to the environment variable `PYTHONPATH`.
+Add `<path-to-directory-where-repository-was-cloned-to>\SummitBTW\sumo-0.32.0\tools\` to the environment variable `PYTHONPATH`.
