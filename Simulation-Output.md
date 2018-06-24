@@ -1,3 +1,20 @@
+## Index
+
+* [Introduction](#introduction)
+* [Available Output Files](#available-output-files)
+    * [Vehicle-based information, disaggregated](vehicle-based-information,-disaggregated)
+    * [Simulated detectors](simulated-detectors)
+    * [Values for edges or lanes](values-for-edges-or-lanes)
+    * [Values for junctions](values-for-junctions)
+    * [Vehicle-based information](vehicle-based-information)
+    * [Simulation(network)-based information](simulation(network)-based-information)
+    * [Traffic lights-based information](traffic-lights-based-information)
+    * [Additional Debugging Outputs](additional-debugging-outputs)
+* [Commandline Output (verbose)](commandline-output-(verbose))
+    * [Vehicle Counts](vehicle-counts)
+    * [Timing Data](timing-data)
+    * [Aggregated Traffic Measures](aggregated-traffic-measures)
+
 # Introduction
 SUMO allows to generate a large number of different measures. All write the values they collect into files or a socket connection following the common rules for writing files. Per default, all are disabled, and have to be triggered individually. Some of the available outputs (raw vehicle positions dump, trip information, vehicle routes information, and simulation state statistics) are triggered using command line options, the others have to be defined within additional-files.
 
