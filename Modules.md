@@ -6,7 +6,7 @@ Roughly speaking, our project is divided into 5 different modules:
 - [Unity](#unity)
 
 ### Management
-This module is the website's home. All code related to the Web development is written there, GUI and Backend alike.
+This module is the website's home. All code related to the Web development is written there, GUI and Backend alike. The website was designed with [Flask](http://flask.pocoo.org/).
 
 ### Scheduler
 The algorithmic part of our project lies here. In this module you will find the implementation for all of the algorithms described in the [Algorithms Page](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Algorithms). 
