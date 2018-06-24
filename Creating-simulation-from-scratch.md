@@ -12,12 +12,12 @@ python simulator/preprocess/create_simulation_from_scratch.py <path-to-destinati
 ```
 
 The script will then generate 5 files and save it in the <destination-directory>:
-e2.add.xml: include all [lane area detectors](http://sumo.dlr.de/wiki/Simulation/Output/Lanearea_Detectors_(E2)) in the network.
-routes.rou.alt.xml: .
-routes.rou.xml: include all Vehicles, Vehicle Types and Routes.
-trips.trips.xml:
-<destination-directory>.net.xml:
-<destination-directory>.sumocfg.xml:
+* e2.add.xml: include all [lane area detectors](http://sumo.dlr.de/wiki/Simulation/Output/Lanearea_Detectors_(E2)) in the network.
+* routes.rou.alt.xml: [route alternatives file](http://sumo.dlr.de/wiki/Demand/Dynamic_User_Assignment#General_behavior).
+* routes.rou.xml: include all [Vehicles, Vehicle Types and Routes](http://sumo.dlr.de/wiki/Definition_of_Vehicles,_Vehicle_Types,_and_Routes).
+* trips.trips.xml: [trip definitions](http://sumo.dlr.de/wiki/Definition_of_Vehicles,_Vehicle_Types,_and_Routes#Incomplete_Routes_.28trips_and_flows.29) for [DUAROUTER](http://sumo.dlr.de/wiki/DUAROUTER) and [SUMO](http://sumo.dlr.de/wiki/SUMO).
+* <destination-directory>.net.xml: the [network file](http://sumo.dlr.de/wiki/Networks/SUMO_Road_Networks).
+* <destination-directory>.sumocfg.xml: Configuration file for [SUMO](http://sumo.dlr.de/wiki/SUMO) and [SUMO-GUI](http://sumo.dlr.de/wiki/SUMO-GUI).
 
 
 Our simulations work with .net.xml files, which are written in a special format designed for easily and clearly defining a road network (map) for a simulation. These files contain all data relevant to a simulation on a map - junctions, roads, lanes and traffic lights.
