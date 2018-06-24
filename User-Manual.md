@@ -3,7 +3,6 @@ If you are looking to quickly use our product, this is exactly the place for you
 ## Contents
 - [Getting Started](#getting-started)
 - [Comparing Schedulers](#comparing-schedulers)
-    * [Statistics](#statistics)
 - [Simulation Visualization](#simulation-visualization)
 
 ## Getting Started
