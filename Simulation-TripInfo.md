@@ -1,7 +1,15 @@
+## Index
+
+* [Instantiating within the Simulation](#instantiating-within-the-simulation)
+* [Generated Output](#generated-output)
+    * [Devices](devices)
+    * [Person and Container Output](person-and-container-output)
+* [Aggregated Output](aggregated-output)
+
 ## Instantiating within the Simulation
 The simulation is forced to generate this output using the option _--tripinfo-output `<FILE>`_ on the command line/within a configuration. This output contains the information about each vehicle's departure time, the time the vehicle wanted to start at (which may be lower than the real departure time) and the time the vehicle has arrived. The information is generated for each vehicle as soon as the vehicle arrived at its destination and is removed from the network.
 
-Generated Output
+## Generated Output
 The format is as following:
 
 ```
