@@ -8,7 +8,7 @@ This script can be found at [SummitBTW/simulator/preprocess/create_simulation_fr
 In order to run this script, run the following command (from the directory SummitBTW):
 
 ```bash
-python simulator/preprocess/create_simulation_from_net.py <path-to-directory> <desired-number-of-cars-in-simulation>
+python -m simulator.preprocess.create_simulation_from_net <path-to-directory> <desired-number-of-cars-in-simulation>
 ```
 The network file should be placed in the `<directory>`.
 
