@@ -1,10 +1,10 @@
 ## Running the script
 
 We provide a simple script to generate such a trip simulation, with a user-specified name of an algorithm.
-There are 3 possible algorithms: AdvancedScheduler, MaxOccupancyScheduler and StaticScheduler.
+There are 3 possible algorithms: AdvancedScheduler, MaxOccupancyScheduler and StaticScheduler. You can find a description of the algorithms in the [Algorithms Page](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Algorithms).
 
-We should run a simulation before using the following script ([Creating simulation from scratch](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Creating-simulation-from-scratch) or [Creating simulation from network
-](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Creating-simulation-from-network))
+Before using the following script, you should create a simulation using one of the simulation creation sctipts ([Creating simulation from scratch](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Creating-simulation-from-scratch) or [Creating simulation from network
+](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Creating-simulation-from-network)).
 
 The output directory of the simulation should be `<path-to-simulation-directory>`.
 
