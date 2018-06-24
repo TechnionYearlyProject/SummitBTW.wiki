@@ -4,5 +4,6 @@
     - [Visualization](https://github.com/TechnionYearlyProject/SummitBTW/wiki/User-Manual#simulation-visualization)
 - [Developer Manual](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Developer-Manual)
     - [Installation](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Installation)
+    - [Scripts](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Scripts)
 - [Algorithms](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Algorithms)
 - [Statistics](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Statistics)
