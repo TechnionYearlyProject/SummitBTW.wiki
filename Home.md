@@ -17,7 +17,7 @@ Evaluating our scheduling algorithm showed a significant improvement in traffic 
 
 Applications to minimize one’s driving time are already exist. A few examples are Waze and Google Maps. These applications are designed to save the driving time for a single person. These applications are used by millions of users and do their job very good.
 
-### # Problems of other Applications
+### Problems of other Applications
 One problem with their approach is the “local” approach to minimize driving time, i.e. minimize a single driver’s driving time. There are many factors which cannot be controlled and overcome by this approach. Among these factors are traffic accidents, bad traffic flow on the road and many more.
 Therefore the “local” approach is inherently limited and cannot increase the traffic flow by a massive scale. A different approach is called for to improve the traffic flow not of a single driver but of much bigger scale.
 The eager supporters of the local approach could claim that a central computer taking into account millions of “local” users, could increase traffic flow by massive scale. As a consequence, and no new approach is needed.
