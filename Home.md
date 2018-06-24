@@ -2,6 +2,9 @@
 
 Welcome to the SummitBTW wiki!
 
+## Table of Contents
+- [Introduction]
+
 ## Problem
 Driving is an essential part of every man’s life. Almost every day we use are driving a car or using public transportation. The influence of efficient traffic control and flow on our lives is huge. The immediate impact is of course saving time in driving and prevent wasting time on the roads. But less obvious implications are also environmental and economical.
 Pollution caused by congested conditions is much higher, compared to uncongested conditions. Pollution is known to be a major public-health issue. Moreover it is known cause cancer and lunge diseases. In addition, high pollution has also an environmental impact. This is including damage to other living creatures such as livestock, plants and even bacteria.
