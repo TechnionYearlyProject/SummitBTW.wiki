@@ -1,8 +1,0 @@
-- [User Manual](https://github.com/TechnionYearlyProject/SummitBTW/wiki/User-Manual)
-    - [Custom Maps](https://github.com/TechnionYearlyProject/SummitBTW/wiki/User-Manual#creating-custom-maps)
-    - [Algorithm Analysis](https://github.com/TechnionYearlyProject/SummitBTW/wiki/User-Manual#comparing-schedulers)
-    - [Visualization](https://github.com/TechnionYearlyProject/SummitBTW/wiki/User-Manual#simulation-visualization)
-- [Developer Manual](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Developer-Manual)
-    - [Installation](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Installation)
-- [Algorithms](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Algorithms)
-- [Statistics](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Statistics)
