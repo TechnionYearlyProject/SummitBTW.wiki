@@ -2,6 +2,7 @@ If you are looking to quickly use our product, this is exactly the place for you
 
 ## Contents
 - [Getting Started](#getting-started)
+- [Creating Custom Maps](#creating-custom-maps)
 - [Comparing Schedulers](#comparing-schedulers)
 - [Simulation Visualization](#simulation-visualization)
 
@@ -10,15 +11,18 @@ Open your favorite web browser, and enter the following address: [summitbtw.azur
 
 If you want to compare the performance of different scheduling algorithms, head over to the [Comparing Schedulers](#comparing-schedulers) section. If you want to run a simulation visually, head over to the [Simulation Visualization](#simulation-visualization) section.
 
+## Creating Custom Maps
+
+
 ## Comparing Schedulers
 After entering the website, you should be able to see a menu section on the left side of the screen, like so:
-<img align="center" width="150" height="200" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/menu.PNG">
+<img align="center" width="125" height="225" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/menu.PNG">
 
 If you do not see this menu, click on the menu icon <img align="center" width="25" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/menu_icon.PNG"> on the top left corner of the screen, and the menu slider will pop open.
 
 Now, click on the <img align="center" width="100" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/compare_icon.PNG"> option, and you will be redirected to a zone where you can compare different scheduling algorithms.
 
-<p align="center"><img width="400" height="200" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/compare_page.PNG"></p>
+<p align="center"><img width="500" height="250" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/compare_page.PNG"></p>
 
 By clicking on either one of these <img align="center" width="200" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/algorithms_opt.PNG"> buttons, you decide which algorithms to run the analysis on. You can choose any number and combination of algorithms, but must choose at least one. A detailed overview of the available algorithms can be found in the [Algorithms Page](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Algorithms). Next, you can choose (exactly) one map from the following <img align="center" width="200" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/map_opt.PNG"> options:
 ##### Available Maps:
