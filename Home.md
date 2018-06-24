@@ -10,7 +10,8 @@ Welcome to the SummitBTW wiki!
     - [User Manual](https://github.com/TechnionYearlyProject/SummitBTW/wiki/User-Manual)
     - [Developer Manual](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Developer-Manual)
 - Helpful Links
-    - ble
+    - [Project HLD](https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/HLD%20Document%20-%20BTW%20-%20V2.pdf)
+    - [Project Paper](https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/paper.pdf)
 
 
 
