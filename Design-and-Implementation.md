@@ -3,7 +3,7 @@
 We can divide our project into three main parts: 
 - [The Simulator](#the-simulator) 
 - [City Hall’s Interface](#city-halls-interface)
-- [The Scheduling Algorithm](#the-scheduling-algorithm). 
+- [The Scheduling Algorithms](#the-scheduling-algorithm). 
 
 The simulator generates the simulated traffic of our city, and displays it visually. The city hall’s interface can get real time statistics on the current traffic flow and compare different algorithms to optimize the traffic flow. The scheduling algorithm manages the traffic lights in the entire city by the input it receives from the simulation’s traffic sensors. We wrote our entire project in Python.
 
@@ -35,7 +35,7 @@ The third part of our project is the scheduling algorithm. The algorithm decides
 From the implementation’s point of view, the scheduler is an abstract class that initialized with a City (a class described above). In addition, a scheduler class has to implement a schedule method that upon calling, schedules the traffic lights.
 All operations on traffic lights, e.g. setting a traffic light green, check whether a traffic light is green, receive input from a detector, is done via the class methods of the object. The class method operations are implemented with TraCI.
 
-## The Scheduling Algorithm
+## The Scheduling Algorithms
 
 We consider several scheduling algorithms, which will be presented in the following paragraphs. This will conclude the implementation description.
 * The first algorithm is the **Static Scheduler**. This is the default scheduling algorithm of SUMO. This algorithm gives each lane in each junction a constant amount of green-light time, in a round robin way. There are two main observations to this scheduler: it schedules each junction independently of the other junctions. In addition, it does not use the input from the detectors on the lanes. Therefore, this scheduling algorithm corresponds with the scheduling algorithm of a non-smart city (regular city).
