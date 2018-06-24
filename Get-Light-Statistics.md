@@ -1,6 +1,8 @@
 ## Running the script
 
-We provide a simple script to generate such [statistics](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Statistics), with a user-specified detectors output files.
+We provide a simple script to generate for each detector (for each simulation):
+* The maximum length of a traffic jam - in meters
+* The maximum length of a traffic jam - in vehicles
 
 Before using the following script, you should create a detectors output files using [Trip Simulation](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Trip-Simulation) or [Full Simulation](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Full-Simulation).
 
