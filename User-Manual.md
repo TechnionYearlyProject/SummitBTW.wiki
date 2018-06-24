@@ -12,7 +12,7 @@ If you want to compare the performance of different scheduling algorithms, head 
 
 ## Comparing Schedulers
 After entering the website, you should be able to see a menu section on the left side of the screen, like so:
-<img align="center" width="200" height="200" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/menu.PNG">
+<img align="center" width="150" height="200" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/menu.PNG">
 
 If you do not see this menu, click on the menu icon <img align="center" width="25" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/menu_icon.PNG"> on the top left corner of the screen, and the menu slider will pop open.
 
