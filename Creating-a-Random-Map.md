@@ -6,7 +6,7 @@ This script can be found at [SummitBTW/simulator/preprocess/network.py](https://
 
 In order to run this script, run the following command (from the directory `SummitBTW`):
 ```bash
-python simulator/preprocess/network.py <path-to-destination-directory> <desired-number-of-junctions-in-network>
+python -m simulator.preprocess.network <path-to-destination-directory> <desired-number-of-junctions-in-network>
 ```
 
 The script will then generate a `<destination-directory>.net.xml` file with the same name as the destination directory, and save it in that directory.
