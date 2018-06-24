@@ -30,3 +30,5 @@ pip install prettytable
 Add the environment variable `SUMO_HOME` with the path to the SUMO directory in the repository main directory- `<path-to-directory-where-repository-was-cloned-to>\SummitBTW\sumo-0.32.0`.
 
 Add `<path-to-directory-where-repository-was-cloned-to>\SummitBTW\sumo-0.32.0\tools\` to the environment variable `PYTHONPATH`.
+
+Add `<path-to-directory-where-repository-was-cloned-to>\SummitBTW\sumo-0.32.0\bin\` and `<path-to-directory-where-repository-was-cloned-to>\SummitBTW\sumo-0.32.0\tools\` to the System `Path` variable.
