@@ -6,7 +6,7 @@ This script can be found at [SummitBTW/simulator/preprocess/network.py](https://
 
 In order to run this script, run the following command (from the directory `SummitBTW`):
 ```bash
-python 
+python simulator/preprocess/network.py <arg1> <arg2>
 ```
 
 
