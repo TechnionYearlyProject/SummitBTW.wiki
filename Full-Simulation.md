@@ -4,11 +4,14 @@ We provide a simple script to generate such a full simulation, with a user-speci
 
 There are 3 possible algorithms: AdvancedScheduler, MaxOccupancyScheduler and StaticScheduler.
 
+We should run a simulation before using the following script ([Creating simulation from scratch]https://github.com/TechnionYearlyProject/SummitBTW/wiki/Creating-simulation-from-scratch or [Creating simulation from network
+](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Creating-simulation-from-network))
+
 This script can be found at [SummitBTW/simulator/simulate_full.py](https://github.com/TechnionYearlyProject/SummitBTW/blob/master/simulator/simulate_full.py).
 
 In order to run this script, run the following command (from the directory `SummitBTW`):
 ```bash
-python simulator/simulate_full.py <path-to-destination-directory> <name-of-the-algorithm>
+python simulator/simulate_full.py <path-to-simulation-directory> <name-of-the-algorithm>
 ```
 
 The script will then generate 2 files and save it in the `<destination-directory>`:
