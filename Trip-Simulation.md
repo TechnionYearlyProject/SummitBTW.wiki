@@ -12,7 +12,7 @@ This script can be found at [SummitBTW/simulator/simulate_tripinfo.py](https://g
 
 In order to run this script, run the following command (from the directory `SummitBTW`):
 ```bash
-python simulator/simulate_tripinfo.py <path-to-simulation-directory> <name-of-the-algorithm> <path-for-output-directory> (GUI = 1|0)
+python -m simulator.simulate_tripinfo <path-to-simulation-directory> <name-of-the-algorithm> <path-for-output-directory> (GUI = 1|0)
 ```
 GUI: 1 for simulation without gui and 0 for simulation with gui.
 
