@@ -8,6 +8,6 @@ This script can be found at [SummitBTW/statistics/get_statistics.py](https://git
 
 In order to run this script, run the following command (from the directory `SummitBTW`):
 ```bash
-python statistics/get_statistics.py <tripinfo-output-file1.xml> <tripinfo-output-file2.xml> ... <tripinfo-output-fileN.xml> 
+python -m statistics.get_statistics <tripinfo-output-file1.xml> <tripinfo-output-file2.xml> ... <tripinfo-output-fileN.xml> 
 ```
 
