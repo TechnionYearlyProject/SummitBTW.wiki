@@ -10,6 +10,6 @@ This script can be found at [SummitBTW/statistics/get_light_statistics.py](https
 
 In order to run this script, run the following command (from the directory `SummitBTW`):
 ```bash
-python statistics/get_light_statistics.py <detectors-output-file1.xml> <detectors-output-file2.xml> ... <detectors-output-filen.xml> 
+python -m statistics.get_light_statistics <detectors-output-file1.xml> <detectors-output-file2.xml> ... <detectors-output-filen.xml> 
 ```
 
