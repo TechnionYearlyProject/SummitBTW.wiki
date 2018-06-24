@@ -35,7 +35,6 @@ The format is as following:
    ... information about further vehicles ...
 
 </tripinfos>
-
 ```
 
 Please note that, in contrary to the example above, for each time step, all those values are reported in one line. An entry is written each time a vehicle has arrived at his destination. In prior to this, the written values would not be known.
