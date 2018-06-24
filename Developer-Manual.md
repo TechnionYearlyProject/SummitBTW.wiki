@@ -4,4 +4,4 @@ Just follow the order of the contents, and you should be able to run our code in
 
 ## Contents
 - [Installaion](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Installation)
- 
+- [Running the Project Locally](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Running-the-Project-Locally)
