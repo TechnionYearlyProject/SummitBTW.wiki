@@ -11,8 +11,10 @@ This script can be found at [SummitBTW/simulator/simulate_full.py](https://githu
 
 In order to run this script, run the following command (from the directory `SummitBTW`):
 ```bash
-python simulator/simulate_full.py <path-to-simulation-directory> <name-of-the-algorithm>
+python simulator/simulate_full.py <path-to-simulation-directory> <name-of-the-algorithm> <path-for-output-directory> (GUI = 1|0)
 ```
+
+GUI: 1 for simulation with gui and 0 for without gui.
 
 The script will then generate 2 files and save it in the `<destination-directory>`:
 
