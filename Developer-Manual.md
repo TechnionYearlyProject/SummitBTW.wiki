@@ -6,6 +6,4 @@ Just follow the order of the contents, and you should be able to run our code in
 - [Installaion](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Installation)
 - [Running the Project Locally](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Running-the-Project-Locally)
 - [Modules](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Modules)
-- Useful Scripts
-    - [Creating a random map]
-    - 
+- [Useful Scripts](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Scripts)
