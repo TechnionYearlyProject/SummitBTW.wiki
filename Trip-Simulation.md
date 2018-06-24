@@ -1,6 +1,6 @@
 ## Running the script
 
-We provide a simple script to generate such a (random) network, with a user-specified name of an algorithm.
+We provide a simple script to generate such a trip simulation, with a user-specified name of an algorithm.
 
 This script can be found at [SummitBTW/simulator/simulate_tripinfo.py](https://github.com/TechnionYearlyProject/SummitBTW/blob/master/simulator/simulate_tripinfo.py).
 
