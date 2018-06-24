@@ -6,13 +6,15 @@ There are 3 possible algorithms: AdvancedScheduler, MaxOccupancyScheduler and St
 We should run a simulation before using the following script ([Creating simulation from scratch](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Creating-simulation-from-scratch) or [Creating simulation from network
 ](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Creating-simulation-from-network))
 
+The output directory of the simulation should be <path-to-simulation-directory>.4
+
 This script can be found at [SummitBTW/simulator/simulate_tripinfo.py](https://github.com/TechnionYearlyProject/SummitBTW/blob/master/simulator/simulate_tripinfo.py).
 
 In order to run this script, run the following command (from the directory `SummitBTW`):
 ```bash
 python simulator/simulate_tripinfo.py <path-to-simulation-directory> <name-of-the-algorithm> <path-for-output-directory> (GUI = 1|0)
 ```
-GUI: 1 for simulation with gui and 0 for simulation without gui.
+GUI: 1 for simulation without gui and 0 for simulation with gui.
 
 The script will then generate 2 files and save it in the `<simulation-directory>`:
 
