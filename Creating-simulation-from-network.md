@@ -12,7 +12,7 @@ python simulator/preprocess/create_simulation_from_net.py <path-to-directory> <d
 ```
 The network file should be placed in the <directory>.
 
-The script will then generate 4 files and save it in the <directory>:
+The script will then generate 5 files and save it in the <directory>:
 * e2.add.xml: include all [lane area detectors](http://sumo.dlr.de/wiki/Simulation/Output/Lanearea_Detectors_(E2)) in the network.
 * routes.rou.alt.xml: [route alternatives file](http://sumo.dlr.de/wiki/Demand/Dynamic_User_Assignment#General_behavior).
 * routes.rou.xml: include all [Vehicles, Vehicle Types and Routes](http://sumo.dlr.de/wiki/Definition_of_Vehicles,_Vehicle_Types,_and_Routes).
