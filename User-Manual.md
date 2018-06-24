@@ -9,18 +9,26 @@ If you are looking to quickly use our product, this is exactly the place for you
 ## Getting Started
 Open your favorite web browser, and enter the following address: [summitbtw.azurewebsites.net](http://summitbtw.azurewebsites.net/). That's it! You are now ready to run some simulations.
 
-If you want to compare the performance of different scheduling algorithms, head over to the [Comparing Schedulers](#comparing-schedulers) section. If you want to run a simulation visually, head over to the [Simulation Visualization](#simulation-visualization) section.
-
-## Creating Custom Maps
-
-
-## Comparing Schedulers
 After entering the website, you should be able to see a menu section on the left side of the screen, like so:
 <img align="center" width="125" height="225" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/menu.PNG">
 
 If you do not see this menu, click on the menu icon <img align="center" width="25" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/menu_icon.PNG"> on the top left corner of the screen, and the menu slider will pop open.
 
-Now, click on the <img align="center" width="100" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/compare_icon.PNG"> option, and you will be redirected to a zone where you can compare different scheduling algorithms.
+If you want to create a custom map, head over to the [Creating Custom Maps](#creating-custom-maps) section. If you want to compare the performance of different scheduling algorithms, head over to the [Comparing Schedulers](#comparing-schedulers) section. If you want to run a simulation visually, head over to the [Simulation Visualization](#simulation-visualization) section.
+
+## Creating Custom Maps
+In the left-hand sidebar menu (see the [Getting Started](#getting-started) section if the menu does not appear), click on the <img align="center" width="100" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/map_custom_button.PNG"> option, and you will be redirected to a zone where you can compare different scheduling algorithms
+
+<p align="center"><img width="500" height="225" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/custom_page.PNG"></p>
+
+Scroll the "Junctions" bar to select the number of desired junctions in the custom map. Scroll the "Cars" bar to select the number of desired cars in the simulation for the custom map.
+
+When you are ready, click on the <img align="center" width="50" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/custom_create.PNG"> button. This will take a few moments, but finally will create the desired custom map. Note that you do not have control over the appearance of this map, but only on its size and the number of cars in its simulation.
+
+You can now head over to the [Comparing Schedulers](#comparing-schedulers) section, where this map will be available for analysis.
+
+## Comparing Schedulers
+In the left-hand sidebar menu (see the [Getting Started](#getting-started) section if the menu does not appear), click on the <img align="center" width="100" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/compare_icon.PNG"> option, and you will be redirected to a zone where you can compare different scheduling algorithms.
 
 <p align="center"><img width="500" height="250" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/compare_page.PNG"></p>
 
@@ -29,14 +37,15 @@ By clicking on either one of these <img align="center" width="200" height="25" s
 - Single Junction: A simple map with just one junction - this is indeed the simplest, most straightforward case possible.
 - Neighborhood: A more complicated map, which is intended to simulate a neighborhood.
 - Big City: The most complicated case, which is intended to simulate a big city with many roads and intersections.
+- Customized Map (not available for visualization): The customized map from created in the [previous section](#creating-custom-maps). If no map was created, the previously created map will be used.
 
-Finally, you are ready to go! Hit the <img align="center" width="75" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/compare_button.PNG"> button, and wait until the results are ready. This might take a few moments. You will then be automatically directed to a page where you can see an analysis of the algorithms on the selected map. A detailed overview of the analysis is given in the [Statistics Page](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Statistics).
+Finally, you are ready to go! Hit the <img align="center" width="50" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/compare_button.PNG"> button, and wait until the results are ready. This might take a few moments. You will then be automatically directed to a page where you can see an analysis of the algorithms on the selected map. A detailed overview of the analysis is given in the [Statistics Page](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Statistics).
 
-These statistics can be viewed clearly in the analysis page opened after clicking the <img align="center" width="75" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/compare_button.PNG"> button. 
+These statistics can be viewed clearly in the analysis page opened after clicking the <img align="center" width="50" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/compare_button.PNG"> button. 
 On the top-right corner of this page, the <img align="center" width="75" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/export_csv.PNG"> button can be found. Clicking this button will download a CSV file to your computer with the same statistics shown on the page.
 
 ## Simulation Visualization
-In the left-hand sidebar menu (see the beginning of the [previous section](#comparing-schedulers) if the menu does not appear), click on the <img align="center" width="100" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/simulation_icon.PNG"> option, and you will be redirected to a zone where you can visualize a simulation on several maps with the desired scheduling algorithms.
+In the left-hand sidebar menu (see the [Getting Started](#getting-started) section if the menu does not appear), click on the <img align="center" width="100" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/simulation_icon.PNG"> option, and you will be redirected to a zone where you can visualize a simulation on several maps with the desired scheduling algorithms.
 
 You should now see the following page:
 <p align="center"><img width="400" height="300" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/simulation_loading.PNG"></p>
