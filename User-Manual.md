@@ -25,7 +25,8 @@ By clicking on either one of these <img align="center" width="200" height="25" s
 - Neighborhood: A more complicated map, which is intended to simulate a neighborhood.
 - Big City: The most complicated case, which is intended to simulate a big city with many roads and intersections.
 
-Finally, you are ready to go! Hit the <img align="center" width="75" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/compare_button.PNG"> button, and wait until the results are ready. This might take a few moments. You will then be automatically directed to a page where you can see an analysis of the algorithms on the selected map. A detailed overview of the analysis is given in the [statistics page](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Statistics)
+Finally, you are ready to go! Hit the <img align="center" width="75" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/compare_button.PNG"> button, and wait until the results are ready. This might take a few moments. You will then be automatically directed to a page where you can see an analysis of the algorithms on the selected map. A detailed overview of the analysis is given in the [Statistics Page](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Statistics).
+
 These statistics can be viewed clearly in the analysis page opened after clicking the <img align="center" width="75" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/compare_button.PNG"> button. 
 On the top-right corner of this page, the <img align="center" width="75" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/export_csv.PNG"> button can be found. Clicking this button will download a CSV file to your computer with the same statistics shown on the page.
 
