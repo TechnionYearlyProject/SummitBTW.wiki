@@ -4,11 +4,11 @@ Our simulations work with [`.net.xml`](http://sumo.dlr.de/wiki/Networks/SUMO_Roa
 
 We provide a simple script to generate such a (random) network, with a user-specified number of junctions.
 
-This script can be found at [SummitBTW/simulator/preprocess/network.py](https://github.com/TechnionYearlyProject/SummitBTW/blob/master/simulator/preprocess/network.py).
+This script can be found at [SummitBTW/simulator/simulate_tripinfo.py](https://github.com/TechnionYearlyProject/SummitBTW/blob/master/simulator/simulate_tripinfo.py).
 
 In order to run this script, run the following command (from the directory `SummitBTW`):
 ```bash
-python simulator/preprocess/network.py <path-to-destination-directory> <desired-number-of-junctions-in-network>
+python simulator/simulate_tripinfo.py <path-to-destination-directory> <desired-number-of-junctions-in-network>
 ```
 
 The script will then generate a `<destination-directory>.net.xml` file with the same name as the destination directory, and save it in that directory.
