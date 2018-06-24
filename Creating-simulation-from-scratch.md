@@ -8,7 +8,7 @@ This script can be found at [SummitBTW/simulator/preprocess/create_simulation_fr
 In order to run this script, run the following command (from the directory SummitBTW):
 
 ```bash
-python simulator/preprocess/create_simulation_from_scratch.py <path-to-destination-directory> <desired-number-of-junctions-in-network> <desired-number-of-cars-in-simulation>
+python simulator/preprocess/create_simulation_from_scratch.py -m <path-to-destination-directory> <desired-number-of-junctions-in-network> <desired-number-of-cars-in-simulation>
 ```
 
 The script will then generate 6 files and save it in the `<destination-directory>`:
