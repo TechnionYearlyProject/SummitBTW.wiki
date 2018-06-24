@@ -1,6 +1,6 @@
 ## All Scritps
 
-* Creating simulation:
+* Creating simulations:
     * [Creating simulation from scratch](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Creating-simulation-from-scratch)
     * [Creating simulation from network](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Creating-simulation-from-network)
 
