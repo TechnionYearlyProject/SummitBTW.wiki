@@ -1,3 +1,10 @@
+## Index
+
+* [Simulation FullOutput](simulation-fulloutput)
+* [Instantiating within the Simulation](#instantiating-within-the-simulation)
+* [Generated Output](#generated-output)
+
+## Simulation FullOutput
 The idea behind this option is to improve the capabilities of the existing netstate-dump option. The produced XML Structure contains information about the edges, lanes, vehicles and traffic lights. The intention for this option was to check the simulation results without having to record all the simulation commands e.g. traci.
 
 ## Instantiating within the Simulation
