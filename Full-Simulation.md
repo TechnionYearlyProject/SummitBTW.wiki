@@ -12,4 +12,4 @@ python simulator/simulate_full.py <path-to-destination-directory> <name-of-the-a
 The script will then generate 2 files and save it in the `<destination-directory>`:
 
 * `<destination-directory>_detectors-output_AdvancedScheduler.xml`: include all [lane area detectors](http://sumo.dlr.de/wiki/Simulation/Output/Lanearea_Detectors_(E2)) in the network.
-* `<destination-directory>_tripinfo-output_AdvancedScheduler.xml`: [FullOutput](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Simulation----FullOutput) file.
+* `<destination-directory>_tripinfo-output_AdvancedScheduler.xml`: [FullOutput](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Simulation-FullOutput) file.
