@@ -20,4 +20,4 @@ The script will then generate 6 files and save it in the `<destination-directory
 * `<destination-directory>.sumocfg.xml`: Configuration file for [SUMO](http://sumo.dlr.de/wiki/SUMO) and [SUMO-GUI](http://sumo.dlr.de/wiki/SUMO-GUI).
 
 
-More about [Simulation Output](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Simulation---Output)
+More about [Simulation Output](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Simulation-Output)
