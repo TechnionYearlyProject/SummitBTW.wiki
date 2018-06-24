@@ -21,6 +21,7 @@ Now, click on the <img align="center" width="100" height="25" src="https://githu
 <p align="center"><img width="400" height="200" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/compare_page.PNG"></p>
 
 By clicking on either one of these <img align="center" width="200" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/algorithms_opt.PNG"> buttons, you decide which algorithms to run the analysis on. You can choose any number and combination of algorithms, but must choose at least one. A detailed overview of the available algorithms can be found in the [Algorithms Page](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Algorithms). Next, you can choose (exactly) one map from the following <img align="center" width="200" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/map_opt.PNG"> options:
+##### Available Maps:
 - Single Junction: A simple map with just one junction - this is indeed the simplest, most straightforward case possible.
 - Neighborhood: A more complicated map, which is intended to simulate a neighborhood.
 - Big City: The most complicated case, which is intended to simulate a big city with many roads and intersections.
@@ -31,3 +32,45 @@ These statistics can be viewed clearly in the analysis page opened after clickin
 On the top-right corner of this page, the <img align="center" width="75" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/export_csv.PNG"> button can be found. Clicking this button will download a CSV file to your computer with the same statistics shown on the page.
 
 ## Simulation Visualization
+In the left-hand sidebar menu (see the beginning of the [previous section](#comparing-schedulers) if the menu does not appear), click on the <img align="center" width="100" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/simulation_icon.PNG"> option, and you will be redirected to a zone where you can visualize a simulation on several maps with the desired scheduling algorithms.
+
+You should now see the following page:
+<p align="center"><img width="400" height="300" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/simulation_loading.PNG"></p>
+
+Wait a few moments for the page to load, until you see the following screen:
+<p align="center"><img width="400" height="300" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/simulation_loaded.PNG"></p>
+
+Now, you can choose the configuration for the simulation you want to visualize. 
+
+- Note: At any time, you are able to switch to full-screen mode by clicking on the <img align="center" width="75" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/sim_fullscreen.PNG"> button.
+
+##### Choosing a Simulation Map
+In order to pick a map, click on the <img align="center" width="100" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/sim_map_button.PNG"> button. 
+
+A small window will roll open, like so: <img align="center" width="100" height="100" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/sim_map_choose.PNG">. A description of the available maps can be found in the [previous section](#available-maps). Choose your preferred map by clicking on it.
+
+##### Choosing a Scheduling Algorithm
+In order to pick a scheduling algorithm, click on the <img align="center" width="100" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/sim_algo_button.PNG"> button.
+
+A small window will roll open, like so: <img align="center" width="100" height="100" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/sim_algo_choose.PNG">. 
+
+A description of the available algorithms can be found in the [Algorithms Page](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Algorithms). Choose your preferred algorithm by clicking on it.
+
+In order to apply your selection, click on the <img align="center" width="100" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/sim_change.PNG"> button.
+This could take a while (up to a minute), as the maps might be relatively big.
+
+- When the simulation is ready, you should be able to zoom-in and zoom-out by scrolling the mouse-wheel. you should also be able to move the map around by clicking on it and dragging it to your desired location.
+<p align="center"><img width="400" height="300" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/city_loaded.PNG"></p>
+
+##### Running the Simulation
+When the simulation is fully loaded, you can control it with the following buttons:
+- <img align="center" width="100" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/sim_play.PNG"> - runs the simulation continuously. You should start seeing vehicles driving in the loaded map, like so:
+<p align="center"><img width="400" height="300" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/city_run.PNG"></p>
+
+- <img align="center" width="100" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/sim_stop.PNG"> - pauses the simulation run. This button Will appear after clicking on the "play" button in the same location.
+
+- <img align="center" width="100" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/sim_next.PNG"> - runs a single simulation step.
+
+
+
+
