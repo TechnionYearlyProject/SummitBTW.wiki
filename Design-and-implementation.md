@@ -1,6 +1,6 @@
 ## Overview
 
-We can divide our project into three main parts: [the simulator](#the-simulator), [city hall’s interface](#city-halls-interface), and [the scheduling algorithm](#the-scheduling-algorithm). The simulator generates the simulated traffic of our city, and displays it visually. The city hall’s interface can get real time statistics on the current traffic flow and compare different algorithms to optimize the traffic flow. The scheduling algorithm manages the traffic lights in the entire city by the input it receives from the simulation’s traffic sensors. We wrote our entire project in python.
+We can divide our project into three main parts: [the simulator](#the-simulator), [city hall’s interface](#city-halls-interface), and [the scheduling algorithm](#the-scheduling-algorithm). The simulator generates the simulated traffic of our city, and displays it visually. The city hall’s interface can get real time statistics on the current traffic flow and compare different algorithms to optimize the traffic flow. The scheduling algorithm manages the traffic lights in the entire city by the input it receives from the simulation’s traffic sensors. We wrote our entire project in Python.
 
 ## The simulator
 
