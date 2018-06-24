@@ -1,4 +1,4 @@
-## All Scritps
+## All Scripts
 
 * [Creating a Random Map](https://github.com/TechnionYearlyProject/SummitBTW/wiki/Creating-a-Random-Map)
 
