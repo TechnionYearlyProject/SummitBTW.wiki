@@ -1,4 +1,4 @@
-Our simulations work with [.net.xml](http://sumo.dlr.de/wiki/Networks/SUMO_Road_Networks) files, which are written in a special format designed for easily and clearly defining a road network (map) for a simulation. These files contain all data relevant to a simulation on a map - junctions, roads, lanes and traffic lights. 
+Our simulations work with [`.net.xml`](http://sumo.dlr.de/wiki/Networks/SUMO_Road_Networks) files, which are written in a special format designed for easily and clearly defining a road network (map) for a simulation. These files contain all data relevant to a simulation on a map - junctions, roads, lanes and traffic lights. 
 
 We provide a simple script to generate such a (random) network, with a user-specified number of junctions.
 
@@ -6,7 +6,9 @@ This script can be found at [SummitBTW/simulator/preprocess/network.py](https://
 
 In order to run this script, run the following command (from the directory `SummitBTW`):
 ```bash
-python simulator/preprocess/network.py <arg1> <arg2>
+python simulator/preprocess/network.py <path-to-destination-directory> <desired-number-of-junctions-in-network>
 ```
+
+The script will then generate a `<destination-directory>.net.xml` file with the same name as the destination directory, and save it in that directory.
 
 
