@@ -11,7 +11,7 @@ In order to run this script, run the following command (from the directory Summi
 python simulator/preprocess/create_simulation_from_scratch.py <path-to-destination-directory> <desired-number-of-junctions-in-network> <desired-number-of-cars-in-simulation>
 ```
 
-The script will then generate 6 files and save it in the '<destination-directory>':
+The script will then generate 6 files and save it in the `<destination-directory>`:
 * e2.add.xml: include all [lane area detectors](http://sumo.dlr.de/wiki/Simulation/Output/Lanearea_Detectors_(E2)) in the network.
 * routes.rou.alt.xml: [route alternatives file](http://sumo.dlr.de/wiki/Demand/Dynamic_User_Assignment#General_behavior).
 * routes.rou.xml: include all [Vehicles, Vehicle Types and Routes](http://sumo.dlr.de/wiki/Definition_of_Vehicles,_Vehicle_Types,_and_Routes).
