@@ -60,7 +60,7 @@ Now, you can choose the configuration for the simulation you want to visualize.
 ##### Choosing a Simulation Map
 In order to pick a map, click on the <img align="center" width="100" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/sim_map_button.PNG"> button. 
 
-A small window will roll open, like so: <img align="center" width="100" height="100" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/sim_map_choose.PNG">. A description of the available maps can be found in the [previous section](#available-maps). Choose your preferred map by clicking on it.
+A small window will roll open, like so: <img align="center" width="100" height="100" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/sim_map_choice.PNG">. A description of the available maps can be found in the [previous section](#available-maps). Choose your preferred map by clicking on it.
 
 ##### Choosing a Scheduling Algorithm
 In order to pick a scheduling algorithm, click on the <img align="center" width="100" height="25" src="https://github.com/TechnionYearlyProject/SummitBTW/blob/master/materials/wiki/sim_algo_button.PNG"> button.
